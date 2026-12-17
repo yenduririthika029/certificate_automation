@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CertifyGrid — Access</title>
+  <link href="https://fonts.googleapis.com/css2?family=SUSE:wght@600;700&family=Recursive:wght@400;600&family=Source+Code+Pro:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="login-wrap">
+    <form method="post" class="card login">
+      <header class="card-head">
+        <div class="brand">
+          <div class="logo" aria-hidden="true" style="width:32px;height:32px;border-radius:9px">
+            <svg class="ic" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          </div>
+          <h2 style="font-size:16px">CertifyGrid</h2>
+        </div>
+        <span class="tag lime">LOCKED</span>
+      </header>
+      <div class="pad">
+        <label class="field"><span class="mono small muted upper">Access code shown on the laptop</span>
+          <input name="code" inputmode="numeric" autofocus required autocomplete="off" placeholder="Enter code"></label>
+        <button class="btn primary wide">Open</button>
+        <p class="bad mono small" role="alert">{{ error }}</p>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,4 @@
+flask
+openpyxl
+python-pptx
+comtypes; sys_platform == "win32"
